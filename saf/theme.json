@@ -1,0 +1,16 @@
+{
+  "mode": "dark",
+  "colors": {
+    "dark": {
+      "orange": "#5a7df2", "text": "#eeeeee",
+      "card": "rgba(23, 23, 23, 0.3)", "card2": "rgba(23, 23, 23, 0.3)",
+      "bd-panel": "rgba(23, 23, 23, 0.3)", "bd-head": "rgba(90, 125, 242, 0.2)", "bd-hover": "rgba(23, 23, 23, 0.4)"
+    },
+    "light": {
+      "orange": "#5a7df2", "text": "#eeeeee",
+      "card": "rgba(23, 23, 23, 0.3)", "card2": "rgba(23, 23, 23, 0.3)",
+      "bd-panel": "rgba(23, 23, 23, 0.3)", "bd-head": "rgba(90, 125, 242, 0.2)", "bd-hover": "rgba(23, 23, 23, 0.4)"
+    }
+  },
+  "css": "theme.css"
+}

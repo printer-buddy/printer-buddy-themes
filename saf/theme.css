@@ -1,0 +1,43 @@
+html {
+  background-color: #1a1a2e !important;
+  background-image:
+    linear-gradient(135deg, #20395e, #536d93),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px) !important;
+  background-size: cover, 20px 20px, 20px 20px !important;
+  background-repeat: no-repeat, repeat, repeat !important;
+  background-attachment: fixed, fixed, fixed !important;
+}
+
+body {
+  background: transparent !important;
+}
+
+.panel, .card, :is(#page, #home).bd :is(.pb-card, .bd-rail, .bd-top) {
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-radius: 0.5em;
+}
+
+:is(#page, #home).bd .bd-top {
+  backdrop-filter: blur(40px);
+  -webkit-backdrop-filter: blur(40px);
+}
+
+:is(#page, #home).bd .bd-rail button[aria-current="true"] {
+  background: rgba(90, 125, 242, 0.14);
+}
+
+body::before {
+  content: "";
+  background: url("background-logo.svg") center / contain no-repeat;
+  position: fixed;
+  pointer-events: none;
+  z-index: -1;
+  top: 50%;
+  left: 50%;
+  width: 85vmin;
+  height: 85vmin;
+  transform: translate(-50%, -50%);
+  opacity: 0.14;
+}

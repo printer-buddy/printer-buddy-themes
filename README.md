@@ -30,15 +30,14 @@ themes.json            the list
 One entry per theme:
 
 ```json
-{ "id": "my-theme", "name": "My Theme", "author": "your name", "swatch": ["#0B0B0D", "#17161B", "#FF8A1F"], "preview": "preview.png" }
+{ "id": "my-theme", "name": "My Theme", "author": "your name", "preview": "preview.png" }
 ```
 
 | Field | |
 |---|---|
 | `id` | the theme's folder name |
 | `name`, `author` | shown on its card, up to 60 characters each |
-| `swatch` | up to 5 colours shown on its card |
-| `preview` | optional, a picture in the theme's folder shown on its card instead of the swatch |
+| `preview` | a screenshot of the theme in its folder, shown on its card (`.png`, `.jpg`, `.jpeg`, `.gif`, `.svg`); a theme without one isn't listed |
 
 ## theme.json
 

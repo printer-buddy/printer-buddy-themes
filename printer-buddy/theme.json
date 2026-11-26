@@ -1,0 +1,16 @@
+{
+  "colors": {
+    "dark": {
+      "bg": "#0B0B0D", "card": "#17161B", "card2": "#1F1E24", "line": "#26242C", "track": "#2A2830",
+      "text": "#F4F2F8", "muted": "#8E8A99", "purple": "#7C3AED", "lilac": "#C4A7FF",
+      "orange": "#FF8A1F", "red": "#C9372C", "red-text": "#FF6B61",
+      "bd-panel": "#1d1d21", "bd-head": "#232328", "bd-line": "rgba(255, 255, 255, .07)", "bd-hover": "rgba(255, 255, 255, .06)", "bd-deep": "#16161a"
+    },
+    "light": {
+      "bg": "#f4f4f6", "card": "#ffffff", "card2": "#f0f0f3", "line": "#dcdce2", "track": "#e6e6ec",
+      "text": "#1c1b20", "muted": "#6b6878", "purple": "#7C3AED", "lilac": "#6d28d9",
+      "orange": "#FF8A1F", "red": "#C9372C", "red-text": "#c9372c",
+      "bd-panel": "#ffffff", "bd-head": "#f2f2f5", "bd-line": "#dcdce2", "bd-hover": "#ececf1", "bd-deep": "#f7f7f9"
+    }
+  }
+}

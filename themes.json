@@ -1,0 +1,5 @@
+{
+  "themes": [
+    { "id": "printer-buddy", "name": "Printer Buddy", "author": "Printer Buddy", "swatch": ["#0B0B0D", "#17161B", "#FF8A1F"] }
+  ]
+}

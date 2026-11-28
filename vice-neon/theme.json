@@ -1,0 +1,24 @@
+{
+  "mode": "dark",
+  "colors": {
+    "dark": {
+      "bg": "#2a0a5e", "text": "#ffffff", "muted": "#d8c4e8",
+      "orange": "#ff2e88", "purple": "#c026d3", "lilac": "#ffb3d9",
+      "red": "#e74c3c", "red-text": "#ff6b61",
+      "card": "rgba(0, 0, 0, 0.44)", "card2": "rgba(0, 0, 0, 0.32)",
+      "line": "rgba(255, 255, 255, 0.10)", "track": "rgba(255, 255, 255, 0.12)",
+      "bd-panel": "rgba(0, 0, 0, 0.44)", "bd-head": "rgba(0, 0, 0, 0.32)", "bd-line": "rgba(255, 255, 255, 0.08)",
+      "bd-hover": "rgba(255, 46, 136, 0.18)", "bd-deep": "rgba(0, 0, 0, 0.55)"
+    },
+    "light": {
+      "bg": "#2a0a5e", "text": "#ffffff", "muted": "#d8c4e8",
+      "orange": "#ff2e88", "purple": "#c026d3", "lilac": "#ffb3d9",
+      "red": "#e74c3c", "red-text": "#ff6b61",
+      "card": "rgba(0, 0, 0, 0.44)", "card2": "rgba(0, 0, 0, 0.32)",
+      "line": "rgba(255, 255, 255, 0.10)", "track": "rgba(255, 255, 255, 0.12)",
+      "bd-panel": "rgba(0, 0, 0, 0.44)", "bd-head": "rgba(0, 0, 0, 0.32)", "bd-line": "rgba(255, 255, 255, 0.08)",
+      "bd-hover": "rgba(255, 46, 136, 0.18)", "bd-deep": "rgba(0, 0, 0, 0.55)"
+    }
+  },
+  "css": "theme.css"
+}

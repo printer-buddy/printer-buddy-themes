@@ -1,0 +1,98 @@
+/* Vice Neon: purple-to-sunset animated gradient, glass panels, neon buttons.
+   Ported from a Fluidd custom.css (Vibrant Acryl base) by intensivecarebear80. */
+
+html {
+  background-color: #2a0a5e !important;
+  background-image: linear-gradient(45deg, #2a0a5e 0%, #5b0e8c 29%, #7d1a78 66%, #8a4a12 100%) !important;
+  background-size: 200% 400% !important;
+  background-attachment: fixed !important;
+  animation: vn-gradient 30s ease infinite;
+}
+
+body {
+  background: transparent !important;
+}
+
+/* Morphing pink blobs behind everything */
+body::before,
+body::after {
+  content: "";
+  position: fixed;
+  pointer-events: none;
+  z-index: -1;
+  background: rgba(255, 80, 180, 0.18);
+  will-change: border-radius, transform;
+}
+body::before {
+  width: 70vmax;
+  height: 70vmax;
+  left: -20vmin;
+  top: -20vmin;
+  transform-origin: 55% 55%;
+  animation: vn-morph 15s linear infinite alternate, vn-spin 20s linear infinite;
+}
+body::after {
+  width: 70vmin;
+  height: 70vmin;
+  right: -10vmin;
+  bottom: 0;
+  transform-origin: 20% 20%;
+  animation: vn-morph 10s linear infinite alternate, vn-spin 26s linear infinite reverse;
+}
+
+@keyframes vn-gradient {
+  0% { background-position: 0 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0 50%; }
+}
+@keyframes vn-morph {
+  0% { border-radius: 40% 60% 60% 40% / 70% 30% 70% 30%; }
+  100% { border-radius: 40% 60%; }
+}
+@keyframes vn-spin {
+  to { transform: rotate(1turn); }
+}
+
+/* Frosted glass panels */
+.panel, .card, :is(#page, #home).bd :is(.pb-card, .bd-rail, .bd-top) {
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-radius: 15px;
+  border: none;
+  box-shadow: none;
+}
+:is(#page, #home).bd .bd-top {
+  backdrop-filter: blur(40px);
+  -webkit-backdrop-filter: blur(40px);
+}
+:is(#page, #home).bd .bd-rail button[aria-current="true"] {
+  background: linear-gradient(135deg, rgba(255, 46, 136, 0.35), rgba(255, 138, 61, 0.35));
+}
+
+/* Neon buttons: purple-magenta glass, pink edge, sunset glow on hover */
+button:not(:disabled):not([aria-current]):not([role="tab"]) {
+  background: linear-gradient(135deg, rgba(109, 40, 217, 0.6), rgba(192, 38, 211, 0.6));
+  border: 1px solid rgba(255, 46, 136, 0.6);
+  color: #fff;
+  border-radius: 8px;
+  transition: background 0.25s ease, box-shadow 0.25s ease, transform 0.15s ease, border-color 0.25s ease;
+}
+button:not(:disabled):hover {
+  background: linear-gradient(135deg, #ff2e88, #ff8a3d);
+  border-color: rgba(255, 200, 150, 0.8);
+  box-shadow: 0 0 14px rgba(255, 46, 136, 0.75), 0 0 30px rgba(255, 138, 61, 0.4);
+  transform: translateY(-1px);
+}
+button[aria-current="true"],
+button[aria-selected="true"],
+button[aria-pressed="true"] {
+  background: linear-gradient(135deg, #ff2e88, #ff8a3d);
+  border-color: rgba(255, 200, 150, 0.8);
+  box-shadow: 0 0 10px rgba(255, 46, 136, 0.6);
+  color: #fff;
+}
+button:disabled {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.12);
+  box-shadow: none;
+}

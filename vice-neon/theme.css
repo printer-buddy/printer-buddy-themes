@@ -69,30 +69,28 @@ body::after {
   background: linear-gradient(135deg, rgba(255, 46, 136, 0.35), rgba(255, 138, 61, 0.35));
 }
 
-/* Neon buttons: purple-magenta glass, pink edge, sunset glow on hover */
-button:not(:disabled):not([aria-current]):not([role="tab"]) {
-  background: linear-gradient(135deg, rgba(109, 40, 217, 0.6), rgba(192, 38, 211, 0.6));
-  border: 1px solid rgba(255, 46, 136, 0.6);
-  color: #fff;
+/* Neon buttons: purple-magenta glass, pink edge, sunset glow on hover.
+   #page/#home and !important so they win over Printer Buddy's own button styles;
+   the rail, card headers, MMU gates, theme cards, library tiles and sensor names keep their own look. */
+:is(#page, #home, body) button:not(.bd-rail button, .pb-card > header button, .pb-mmu-gate, .pb-thmcard, .bd-libgrid button, .pb-tname):not(:disabled) {
+  background: linear-gradient(135deg, rgba(109, 40, 217, 0.6), rgba(192, 38, 211, 0.6)) !important;
+  border: 1px solid rgba(255, 46, 136, 0.6) !important;
+  color: #fff !important;
   border-radius: 8px;
   transition: background 0.25s ease, box-shadow 0.25s ease, transform 0.15s ease, border-color 0.25s ease;
 }
-button:not(:disabled):hover {
-  background: linear-gradient(135deg, #ff2e88, #ff8a3d);
-  border-color: rgba(255, 200, 150, 0.8);
-  box-shadow: 0 0 14px rgba(255, 46, 136, 0.75), 0 0 30px rgba(255, 138, 61, 0.4);
+:is(#page, #home, body) button:not(.bd-rail button, .pb-card > header button, .pb-mmu-gate, .pb-thmcard, .bd-libgrid button, .pb-tname):not(:disabled):hover,
+:is(#page, #home, body) button:not(.bd-rail button, .pb-card > header button, .pb-mmu-gate, .pb-thmcard, .bd-libgrid button, .pb-tname):is([aria-pressed="true"], [aria-current="true"], [aria-selected="true"], .on) {
+  background: linear-gradient(135deg, #ff2e88, #ff8a3d) !important;
+  border-color: rgba(255, 200, 150, 0.8) !important;
+  box-shadow: 0 0 14px rgba(255, 46, 136, 0.75), 0 0 30px rgba(255, 138, 61, 0.4) !important;
+  color: #fff !important;
+}
+:is(#page, #home, body) button:not(.bd-rail button, .pb-card > header button, .pb-mmu-gate, .pb-thmcard, .bd-libgrid button, .pb-tname):not(:disabled):hover {
   transform: translateY(-1px);
 }
-button[aria-current="true"],
-button[aria-selected="true"],
-button[aria-pressed="true"] {
-  background: linear-gradient(135deg, #ff2e88, #ff8a3d);
-  border-color: rgba(255, 200, 150, 0.8);
-  box-shadow: 0 0 10px rgba(255, 46, 136, 0.6);
-  color: #fff;
-}
-button:disabled {
-  background: rgba(255, 255, 255, 0.06);
-  border-color: rgba(255, 255, 255, 0.12);
-  box-shadow: none;
+:is(#page, #home, body) button:not(.bd-rail button, .pb-card > header button, .pb-mmu-gate, .pb-thmcard, .bd-libgrid button, .pb-tname):disabled {
+  background: rgba(255, 255, 255, 0.06) !important;
+  border-color: rgba(255, 255, 255, 0.12) !important;
+  box-shadow: none !important;
 }

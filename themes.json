@@ -2,6 +2,7 @@
   "themes": [
     { "id": "printer-buddy", "name": "Printer Buddy", "author": "sterling5241", "preview": "preview.png" },
     { "id": "saf", "name": "SAF", "author": "sterling5241", "preview": "preview.png" },
-    { "id": "chefs", "name": "Chefs Edition", "author": "sterling5241, Chef Armstrong", "preview": "preview.png" }
+    { "id": "chefs", "name": "Chefs Edition", "author": "sterling5241, Chef Armstrong", "preview": "preview.png" },
+    { "id": "vice-neon", "name": "Vice Neon", "author": "intensivecarebear80", "preview": "preview.png" }
   ]
 }
